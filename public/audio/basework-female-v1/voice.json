@@ -1,0 +1,12 @@
+{
+  "speaker": "Sam",
+  "company": "BaseWork",
+  "gender": "female",
+  "bank": "basework-female-v1",
+  "recordedClips": 34,
+  "unavailableClips": [
+    "hello",
+    "current-site"
+  ],
+  "delivery": "One fixed female voice reference; connected conversational phrasing; no pitch shifting or time stretching; normalized loudness."
+}

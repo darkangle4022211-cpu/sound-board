@@ -1,0 +1,13 @@
+{
+  "speaker": "Sarah",
+  "company": "BaseWork",
+  "gender": "female",
+  "bank": "sarah-complete-v3",
+  "provider": "Cloudflare Workers AI",
+  "model": "@cf/deepgram/aura-2-en",
+  "voice": "thalia",
+  "recordedClips": 36,
+  "unavailableClips": [],
+  "targetWordsPerMinute": 185,
+  "pitchPreserved": true
+}

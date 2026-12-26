@@ -1,0 +1,371 @@
+[
+  {
+    "id": "hello",
+    "category": "Quick replies",
+    "title": "Hello",
+    "text": "Hello.",
+    "tags": "greeting hi hello",
+    "color": "gray",
+    "shortcut": "1",
+    "audio": "/audio/sarah-complete-v3/hello.mp3",
+    "duration": 0.72
+  },
+  {
+    "id": "no",
+    "category": "Quick replies",
+    "title": "No",
+    "text": "No.",
+    "tags": "no negative",
+    "color": "gray",
+    "shortcut": "2",
+    "audio": "/audio/sarah-complete-v3/no.mp3",
+    "duration": 0.52
+  },
+  {
+    "id": "yes",
+    "category": "Quick replies",
+    "title": "Yes",
+    "text": "Yes.",
+    "tags": "yes agree positive",
+    "color": "gray",
+    "shortcut": "3",
+    "audio": "/audio/sarah-complete-v3/yes.mp3",
+    "duration": 0.59
+  },
+  {
+    "id": "opening",
+    "category": "Introduction",
+    "title": "Website meeting pitch",
+    "text": "It's about your business website. We build and improve websites that help customers find you and contact you. I'm calling to set up a free 15-minute online meeting to show you some ideas.",
+    "tags": "pitch purpose meeting main opening",
+    "color": "green",
+    "shortcut": "4",
+    "audio": "/audio/sarah-complete-v3/opening.mp3",
+    "duration": 10.52
+  },
+  {
+    "id": "who",
+    "category": "Introduction",
+    "title": "Who is this?",
+    "text": "This is Sarah from BaseWork. We build business websites.",
+    "tags": "identity name company sarah basework",
+    "color": "green",
+    "shortcut": "5",
+    "audio": "/audio/sarah-complete-v3/who.mp3",
+    "duration": 2.93
+  },
+  {
+    "id": "why",
+    "category": "Introduction",
+    "title": "Why are you calling?",
+    "text": "To see if a better online presence could bring you more customers.",
+    "tags": "reason purpose why calling",
+    "color": "green",
+    "shortcut": "6",
+    "audio": "/audio/sarah-complete-v3/why.mp3",
+    "duration": 3.44
+  },
+  {
+    "id": "location",
+    "category": "Introduction",
+    "title": "Where are you located?",
+    "text": "Our team works remotely, so we can work with you online.",
+    "tags": "location country remote based",
+    "color": "green",
+    "shortcut": "7",
+    "audio": "/audio/sarah-complete-v3/location.mp3",
+    "duration": 3.16
+  },
+  {
+    "id": "number-source",
+    "category": "Introduction",
+    "title": "How did you get my number?",
+    "text": "I can check the source for you. If you prefer, I can remove your number.",
+    "tags": "phone number source contact remove",
+    "color": "green",
+    "shortcut": "8",
+    "audio": "/audio/sarah-complete-v3/number-source.mp3",
+    "duration": 3.72
+  },
+  {
+    "id": "disclosure",
+    "category": "Introduction",
+    "title": "Are you a robot?",
+    "text": "You're hearing prerecorded responses in an AI-generated voice. I'm Sarah from BaseWork, calling about our website services.",
+    "tags": "robot ai recorded disclosure human person",
+    "color": "green",
+    "shortcut": "9",
+    "audio": "/audio/sarah-complete-v3/disclosure.mp3",
+    "duration": 5.63
+  },
+  {
+    "id": "sales-call",
+    "category": "Introduction",
+    "title": "Is this a sales call?",
+    "text": "Yes, it is. I'll keep it short.",
+    "tags": "sales call honest",
+    "color": "green",
+    "audio": "/audio/sarah-complete-v3/sales-call.mp3",
+    "duration": 2.12
+  },
+  {
+    "id": "trust",
+    "category": "Introduction",
+    "title": "Is this a scam?",
+    "text": "I understand the concern. I can email you our company details and examples so you can check us before agreeing to anything.",
+    "tags": "scam trust verify website company",
+    "color": "green",
+    "audio": "/audio/sarah-complete-v3/trust.mp3",
+    "duration": 6.21
+  },
+  {
+    "id": "more-detail",
+    "category": "Introduction",
+    "title": "More detail",
+    "text": "We'll look at how customers find you now, show you what we could build, and explain the cost. There's no obligation to buy.",
+    "tags": "detail explain meeting no obligation",
+    "color": "green",
+    "audio": "/audio/sarah-complete-v3/more-detail.mp3",
+    "duration": 7.46
+  },
+  {
+    "id": "current-site",
+    "category": "Introduction",
+    "title": "Do you have a website?",
+    "text": "Do you have a website at the moment?",
+    "tags": "discovery follow up current website",
+    "color": "green",
+    "audio": "/audio/sarah-complete-v3/current-site.mp3",
+    "duration": 1.41
+  },
+  {
+    "id": "not-interested",
+    "category": "Objections",
+    "title": "I'm not interested",
+    "text": "I understand. Would a quick look at some ideas be useful, with no obligation?",
+    "tags": "not interested decline refusal",
+    "color": "peach",
+    "audio": "/audio/sarah-complete-v3/not-interested.mp3",
+    "duration": 4.54
+  },
+  {
+    "id": "busy",
+    "category": "Objections",
+    "title": "I'm busy",
+    "text": "No problem. What time should I call back?",
+    "tags": "busy time callback",
+    "color": "peach",
+    "audio": "/audio/sarah-complete-v3/busy.mp3",
+    "duration": 2.19
+  },
+  {
+    "id": "existing-website",
+    "category": "Objections",
+    "title": "I already have a website",
+    "text": "Great. Is it bringing you enough customers?",
+    "tags": "already existing website",
+    "color": "peach",
+    "audio": "/audio/sarah-complete-v3/existing-website.mp3",
+    "duration": 2.28
+  },
+  {
+    "id": "web-person",
+    "category": "Objections",
+    "title": "I have a web person",
+    "text": "That's good. Would a second opinion help?",
+    "tags": "designer agency web person second opinion",
+    "color": "peach",
+    "audio": "/audio/sarah-complete-v3/web-person.mp3",
+    "duration": 2.27
+  },
+  {
+    "id": "dont-need",
+    "category": "Objections",
+    "title": "I don't need one",
+    "text": "Understood. How do most customers find you now?",
+    "tags": "dont need website",
+    "color": "peach",
+    "audio": "/audio/sarah-complete-v3/dont-need.mp3",
+    "duration": 2.6
+  },
+  {
+    "id": "social-media",
+    "category": "Objections",
+    "title": "I use social media",
+    "text": "That helps. A website gives people a place to find your details and book.",
+    "tags": "social media facebook instagram",
+    "color": "peach",
+    "audio": "/audio/sarah-complete-v3/social-media.mp3",
+    "duration": 4.35
+  },
+  {
+    "id": "referrals",
+    "category": "Objections",
+    "title": "I get work by referrals",
+    "text": "That's a great sign. A website helps referred people check you out.",
+    "tags": "referrals word mouth",
+    "color": "peach",
+    "audio": "/audio/sarah-complete-v3/referrals.mp3",
+    "duration": 3.9
+  },
+  {
+    "id": "expensive",
+    "category": "Objections",
+    "title": "I can't afford it",
+    "text": "I understand. The meeting is free, so you can see the cost first.",
+    "tags": "budget expensive afford money",
+    "color": "peach",
+    "audio": "/audio/sarah-complete-v3/expensive.mp3",
+    "duration": 4.23
+  },
+  {
+    "id": "think-about-it",
+    "category": "Objections",
+    "title": "I'll think about it",
+    "text": "Of course. Shall we book a short call so you can ask questions?",
+    "tags": "think later decision",
+    "color": "peach",
+    "audio": "/audio/sarah-complete-v3/think-about-it.mp3",
+    "duration": 3.64
+  },
+  {
+    "id": "email",
+    "category": "Objections",
+    "title": "Send me an email",
+    "text": "Sure. What's the best email address?",
+    "tags": "email send information",
+    "color": "peach",
+    "audio": "/audio/sarah-complete-v3/email.mp3",
+    "duration": 1.96
+  },
+  {
+    "id": "bad-experience",
+    "category": "Objections",
+    "title": "I've had a bad experience",
+    "text": "I'm sorry to hear that. What went wrong?",
+    "tags": "bad experience unhappy past",
+    "color": "peach",
+    "audio": "/audio/sarah-complete-v3/bad-experience.mp3",
+    "duration": 2.34
+  },
+  {
+    "id": "pricing",
+    "category": "Service questions",
+    "title": "How much is it?",
+    "text": "The exact cost depends on what you need. The free meeting is a chance to review the options and get a clear quote.",
+    "tags": "pricing price cost quote",
+    "color": "blue",
+    "audio": "/audio/sarah-complete-v3/pricing.mp3",
+    "duration": 6.55
+  },
+  {
+    "id": "monthly-fees",
+    "category": "Service questions",
+    "title": "Are there monthly fees?",
+    "text": "We'll explain any hosting, maintenance, or other recurring costs in your quote, so you know exactly what you're agreeing to.",
+    "tags": "monthly fees recurring hosting maintenance",
+    "color": "blue",
+    "audio": "/audio/sarah-complete-v3/monthly-fees.mp3",
+    "duration": 6.49
+  },
+  {
+    "id": "timeline",
+    "category": "Service questions",
+    "title": "How long does it take?",
+    "text": "That depends on the size of your website and the features you need. We'll confirm a realistic timeline in your proposal.",
+    "tags": "time timeline delivery deadline",
+    "color": "blue",
+    "audio": "/audio/sarah-complete-v3/timeline.mp3",
+    "duration": 6.52
+  },
+  {
+    "id": "included",
+    "category": "Service questions",
+    "title": "What's included?",
+    "text": "We'll go through the design, mobile layout, contact form, and any other features you need, then confirm what's included in your quote.",
+    "tags": "included scope design mobile contact form",
+    "color": "blue",
+    "audio": "/audio/sarah-complete-v3/included.mp3",
+    "duration": 7.14
+  },
+  {
+    "id": "google",
+    "category": "Service questions",
+    "title": "Can you get me on Google?",
+    "text": "We can help with search visibility, but we can't promise a ranking.",
+    "tags": "google seo search ranking guarantee",
+    "color": "blue",
+    "audio": "/audio/sarah-complete-v3/google.mp3",
+    "duration": 3.89
+  },
+  {
+    "id": "ownership",
+    "category": "Service questions",
+    "title": "Do I own the website?",
+    "text": "We'll explain the ownership and access terms clearly in the proposal before you agree to anything.",
+    "tags": "ownership access website own",
+    "color": "blue",
+    "audio": "/audio/sarah-complete-v3/ownership.mp3",
+    "duration": 5.2
+  },
+  {
+    "id": "portfolio",
+    "category": "Service questions",
+    "title": "Can I see your work?",
+    "text": "Yes. I can email you some examples.",
+    "tags": "portfolio work examples",
+    "color": "blue",
+    "audio": "/audio/sarah-complete-v3/portfolio.mp3",
+    "duration": 2.28
+  },
+  {
+    "id": "payment",
+    "category": "Service questions",
+    "title": "How do I pay?",
+    "text": "We'll confirm the payment methods and schedule in your written quote before you commit.",
+    "tags": "payment methods schedule pay deposit",
+    "color": "blue",
+    "audio": "/audio/sarah-complete-v3/payment.mp3",
+    "duration": 4.32
+  },
+  {
+    "id": "meeting",
+    "category": "Service questions",
+    "title": "What is the meeting?",
+    "text": "A 15-minute online chat about your business, with no obligation.",
+    "tags": "meeting free fifteen minutes online",
+    "color": "blue",
+    "audio": "/audio/sarah-complete-v3/meeting.mp3",
+    "duration": 3.47
+  },
+  {
+    "id": "do-not-call",
+    "category": "Closing",
+    "title": "Stop calling me",
+    "text": "Of course. I'll remove your number. Goodbye.",
+    "tags": "stop calling remove number do not call goodbye",
+    "color": "purple",
+    "audio": "/audio/sarah-complete-v3/do-not-call.mp3",
+    "duration": 2.28
+  },
+  {
+    "id": "wrong-person",
+    "category": "Closing",
+    "title": "Wrong person",
+    "text": "Sorry about that. Who handles your website?",
+    "tags": "wrong person contact",
+    "color": "purple",
+    "audio": "/audio/sarah-complete-v3/wrong-person.mp3",
+    "duration": 2.27
+  },
+  {
+    "id": "ready",
+    "category": "Closing",
+    "title": "Yes, I'm interested",
+    "text": "Great. Would morning or afternoon work better?",
+    "tags": "interested book meeting morning afternoon closing",
+    "color": "purple",
+    "audio": "/audio/sarah-complete-v3/ready.mp3",
+    "duration": 2.28
+  }
+]

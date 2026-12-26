@@ -1,0 +1,27 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "relay-soundboard",
+  "account_id": "dcb94b69f2eb02bb0ad26caa52ad0afe",
+  "workers_dev": true,
+  "main": "worker/index.ts",
+  "compatibility_date": "2025-11-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"],
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "relay-db",
+      "database_id": "51e8cc5e-3b8d-4d4e-8ac6-d0c646cd1cff",
+      "migrations_dir": "migrations",
+    },
+  ],
+  "durable_objects": {
+    "bindings": [{ "name": "ROOMS", "class_name": "CallRoom" }],
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["CallRoom"] }],
+  "observability": { "enabled": true },
+}

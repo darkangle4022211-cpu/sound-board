@@ -1,0 +1,15 @@
+{
+  "method": "Two independent Chrome instances, prerecorded spoken microphone input, live HTTPS site",
+  "checks": {
+    "customerSpeechAtOperator": 0.34603020324774464,
+    "operatorSpeechAtCustomer": 0.400884935810787,
+    "soundboardAtCustomer": 0.30128673794838684,
+    "customerAfterStop": 0.000002611792500810344,
+    "customerStillHeardAfterStop": 0.35047987212652615,
+    "customerRejoin": true,
+    "speechAfterRejoin": 0.25938562667104614,
+    "endCall": true
+  },
+  "roomCode": "52D295AB",
+  "passed": true
+}

@@ -1,0 +1,17 @@
+{
+  "speaker": "Sarah",
+  "company": "BaseWork",
+  "gender": "female",
+  "bank": "sarah-fast-v2",
+  "recordedClips": 31,
+  "unavailableClips": [
+    "hello",
+    "who",
+    "why",
+    "current-site",
+    "ready"
+  ],
+  "targetWordsPerMinute": 185,
+  "pitchPreserved": true,
+  "delivery": "Pitch-preserving faster speech; lower-register outliers removed or corrected."
+}

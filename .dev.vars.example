@@ -1,0 +1,4 @@
+# Optional: use the TURN key's ID and secret from Cloudflare Realtime.
+# The secret is NOT your Cloudflare account API token.
+# TURN_KEY_ID="your-turn-key-id"
+# TURN_KEY_API_TOKEN="your-turn-key-secret"
